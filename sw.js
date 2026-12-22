@@ -1,7 +1,7 @@
 // İchavos — Güvenli Offline-First Service Worker (GitHub Pages alt dizin uyumlu)
 // NOT: Arka plan görselleri (bg-*.jpg) veya veri dosyaları (data/*.json) güncellendiğinde
-// eski cache'in takılı kalmaması için CACHE_VERSION değerini artırın (ör. ichavos-v6 -> ichavos-v7).
-const CACHE_VERSION = 'ichavos-v6';
+// eski cache'in takılı kalmaması için CACHE_VERSION değerini artırın (ör. ichavos-v7 -> ichavos-v8).
+const CACHE_VERSION = 'ichavos-v7';
 
 const CORE_ASSETS = [
   './',
@@ -48,8 +48,8 @@ const CORE_ASSETS = [
 
 const OPTIONAL_BACKGROUNDS = [
   './assets/backgrounds/bg-tank.jpg',
-  './assets/backgrounds/bg-cr7.jpg',
-  './assets/backgrounds/bg-ronnie.jpg',
+  './assets/backgrounds/bg-ronaldo.jpg',
+  './assets/backgrounds/bg-coleman.jpg',
   './assets/backgrounds/bg-tyson.jpg',
   './assets/backgrounds/bg-ali.jpg',
   './assets/backgrounds/bg-kobe.jpg',

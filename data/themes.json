@@ -52,7 +52,10 @@
       "secondary": "#FFB703",
       "border": "rgba(225, 29, 72, 0.22)",
       "accentGlow": "rgba(225, 29, 72, 0.28)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": null
   },
   {
     "id": "light",
@@ -107,7 +110,10 @@
       "secondary": "#D97706",
       "border": "rgba(23, 21, 26, 0.12)",
       "accentGlow": "rgba(225, 29, 72, 0.18)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": null
   },
   {
     "id": "tank",
@@ -122,22 +128,14 @@
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.1) saturate(1.12)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(8, 7, 11, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Sabırla bekle, doğru an geldiğinde tüm gücünle vur.",
-      "Zorluklar seni kırmaz, yumruğunu sertleştirir.",
-      "Ringde gürültü değil, isabet konuşur.",
-      "Boyutun değil, yüreğin ve patlayıcılığın belirler.",
-      "Kimse izlemiyorken yaptığın idman maçı kazandırır.",
-      "Her raunt bir satranç; son hamleyi sen yap.",
       "Hız ve güç birleştiğinde durdurulamaz olursun.",
-      "Darbe almaktan korkma, açık vermeden vur.",
-      "Baltimore sokaklarından zirveye: pes etmek yok.",
       "Tek bir temiz vuruş her şeyi değiştirebilir."
     ],
     "prMessages": [
@@ -166,7 +164,10 @@
       "secondary": "#F59E0B",
       "border": "rgba(244, 63, 94, 0.28)",
       "accentGlow": "rgba(244, 63, 94, 0.34)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-tank.jpg"
   },
   {
     "id": "cr7",
@@ -176,28 +177,20 @@
     "type": "athlete",
     "mode": "dark",
     "icon": "./assets/icons/theme-cr7.svg",
-    "bgImage": "./assets/backgrounds/bg-cr7.jpg",
+    "bgImage": "./assets/backgrounds/bg-ronaldo.jpg",
     "bgStyle": {
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.08) saturate(1.08)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 20%, rgba(7, 10, 18, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Yetenek, sıkı çalışma olmadan hiçbir şeydir.",
-      "Rüyalar yetmez; her gün onlara layık çalışmalısın.",
-      "Ben rekorları kovalamam, rekorlar beni kovalar.",
-      "Kendine inanmıyorsan kimsenin sana inanmasını bekleme.",
-      "Detaylara takıntılı ol; farkı yaratan o yüzde birlik kısımdır.",
-      "Yaş sadece bir sayıdır, zihniyet ise her şeydir.",
-      "Dinlenirken bile zihninde kazanmaya devam et.",
-      "Eleştiriler yakıtındır; sahada cevabını ver.",
-      "En iyi olmak için en çok çalışan sen olmalısın.",
-      "Mükemmellik bir tesadüf değil, günlük bir alışkanlıktır."
+      "Maybe they hate me because I'm too good.",
+      "Her antrenman, her gün daha iyisi olmak için bir şans."
     ],
     "prMessages": [
       "SIUUU! Yeni kişisel rekor tarihe yazıldı!",
@@ -225,7 +218,10 @@
       "secondary": "#38BDF8",
       "border": "rgba(245, 158, 11, 0.28)",
       "accentGlow": "rgba(245, 158, 11, 0.30)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-ronaldo.jpg"
   },
   {
     "id": "ronnie",
@@ -235,28 +231,20 @@
     "type": "athlete",
     "mode": "dark",
     "icon": "./assets/icons/theme-ronnie.svg",
-    "bgImage": "./assets/backgrounds/bg-ronnie.jpg",
+    "bgImage": "./assets/backgrounds/bg-coleman.jpg",
     "bgStyle": {
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.12) saturate(1.1)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(10, 8, 6, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Lightweight baby! Her ağırlık zihninde hafifler.",
-      "Herkes vücut geliştirmeci olmak ister ama kimse ağır kaldırmak istemez!",
-      "Yeah buddy! Acı geçici, büyüme kalıcıdır.",
-      "Son iki tekrar kasın gerçekte başladığı yerdir.",
-      "Yüksek protein, ağır demir ve sıfır bahane.",
-      "Kendini korkutacak kadar büyük hedefler koy.",
-      "Bugün kaldıramadığını yarın ısınma diye kaldırırsın.",
-      "Kraliyet tacı kolay verilmez; her gün salonda hak edilir.",
-      "Tebeşiri sür, kemeri sık ve barı yerden kopar!",
-      "Ağırlığa saygı duy ama asla ondan korkma."
+      "Yeah buddy! Lightweight baby!",
+      "Herkes şampiyon olmak ister, ama kimse o ağırlığı kaldırmak istemez."
     ],
     "prMessages": [
       "LIGHTWEIGHT BABY! Yeni PR paramparça!",
@@ -284,7 +272,10 @@
       "secondary": "#EA580C",
       "border": "rgba(234, 179, 8, 0.28)",
       "accentGlow": "rgba(234, 179, 8, 0.30)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-coleman.jpg"
   },
   {
     "id": "tyson",
@@ -299,23 +290,15 @@
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.15) grayscale(0.25)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(7, 7, 9, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Disiplin, nefret ettiğin şeyi seviyormuş gibi yapmaktır.",
-      "Herkesin yumruğu yiyene kadar bir planı vardır.",
-      "Korku senin dostundur; onu ateşe çevirip kullan.",
-      "Sabah 4'te uyan, çünkü rakibin hâlâ uyuyor.",
-      "Dövüş ringde değil, hazırlık kampında kazanılır.",
-      "Zihnin pes etmediği sürece bedenin devam eder.",
-      "Hızını koru, çeneni kapat, gövdeden başa bitir.",
-      "Cus D'Amato'nun öğüdü: Kontrollü öfke yenilmezdir.",
-      "Kendine acımayı bırak ve kum torbasına odaklan.",
-      "Gerçek şampiyonlar baskı altında parlar."
+      "As long as we persevere and resist, we can achieve anything we want.",
+      "Disiplin, yapmak istemediğin şeyi yapmak zorundayken en iyisini yapmaktır."
     ],
     "prMessages": [
       "IRON MIKE! İlk rauntta rekor nakavtı!",
@@ -343,7 +326,10 @@
       "secondary": "#E5E7EB",
       "border": "rgba(220, 38, 38, 0.30)",
       "accentGlow": "rgba(220, 38, 38, 0.34)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-tyson.jpg"
   },
   {
     "id": "ali",
@@ -358,23 +344,15 @@
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.08) saturate(1.06)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 20%, rgba(9, 10, 8, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Kelebek gibi uç, arı gibi sok!",
-      "Antrenmanın her dakikasından nefret ettim ama 'bırakma' dedim.",
-      "Bugün acı çek ve hayatının geri kalanını şampiyon olarak yaşa.",
-      "İmkansız sadece büyük bir kelimedir; gerçek inançla küçülür.",
-      "Mekik saymaya acımaya başladığımda başlarım.",
-      "Cesareti olmayan insan hayatta risk alamaz.",
-      "Şampiyonlar salonlarda değil, içlerindeki vizyonla doğar.",
-      "Hızlı düşün, hızlı hareket et, asla geri adım atma.",
-      "İnanç varsa, imkansız geçicidir.",
-      "Dünyayı sarsmak için önce kendini yenmelisin."
+      "Remember why you started",
+      "Antrenmanın her dakikasından nefret ettim, ama 'şimdi acı çek, hayatının kalanını şampiyon olarak yaşa' dedim."
     ],
     "prMessages": [
       "THE GREATEST! Dünyayı sarstın — yeni PR!",
@@ -402,7 +380,10 @@
       "secondary": "#10B981",
       "border": "rgba(212, 175, 55, 0.28)",
       "accentGlow": "rgba(212, 175, 55, 0.28)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-ali.jpg"
   },
   {
     "id": "kobe",
@@ -417,23 +398,15 @@
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.1) saturate(1.12)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(10, 7, 16, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Mamba Mentality, her gün dünkünden biraz daha iyi olmaya çalışmaktır.",
-      "İş bitmedi. Dinlenmek için zaman sonra gelecek.",
-      "Başarısızlıktan korkma; denememekten kork.",
-      "Sabah 4 idmanları yıllar içinde kimsenin yakalayamayacağı bir fark yaratır.",
-      "Sürecin kendisine aşık ol, ödül zaten gelir.",
-      "En iyi oyuncular kendilerinden şüphe etmez, sadece çalışır.",
-      "Detaylara gösterilen saygı zaferi doğurur.",
-      "Baskı bir ayrıcalıktır; en iyilerin sahnesidir.",
-      "Kendine verdiğin sözü bozma; karakter orada başlar.",
-      "Son saniye şutunu idmanda bin kez attıktan sonra atarsın."
+      "You vs you.",
+      "Dinlenmek istemiyorum, herkesten daha çok çalışmak istiyorum."
     ],
     "prMessages": [
       "MAMBA MENTALITY! Yeni kişisel rekor!",
@@ -461,7 +434,10 @@
       "secondary": "#FACC15",
       "border": "rgba(168, 85, 247, 0.30)",
       "accentGlow": "rgba(168, 85, 247, 0.34)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-kobe.jpg"
   },
   {
     "id": "goggins",
@@ -476,23 +452,15 @@
       "opacity": 0.24,
       "position": "center center",
       "size": "cover",
-      "filter": "contrast(1.14) saturate(1.06)",
+      "filter": "contrast(1.06) saturate(1.06)",
       "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(7, 9, 12, 0.24) 90%)",
       "overlayOpacity": 0.24,
       "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
-      "Stay hard! Zihnin yüzde 40'ta durmanı söyler ama yolun başındasın.",
-      "Botları kim taşıyacak? Bahane yok, ileri!",
-      "Acı seni geliştirir; konfor alanı zayıflatır.",
-      "Kimse seni kurtarmaya gelmeyecek — kalk ve işini yap.",
-      "Zor olanı seçtiğin gün gerçekten yaşamaya başlarsın.",
-      "Karanlıkta yağmurun altında kimse yokken devam et.",
-      "Geçmişin kurbanı değil, geleceğin mimarı ol.",
-      "Sınırların çoğu zihninin uydurduğu yalanlardır.",
-      "Çerez kavanozunu doldur: En zor günlerini hatırla ve devam et.",
-      "Motivasyon saçmalıktır; zihnini nasırlaştır ve yap."
+      "Control them and you can conquer the world.",
+      "Zihin yorulduğunda, vücut sadece %40'ındadır. Devam et."
     ],
     "prMessages": [
       "WHO'S GONNA CARRY THE BOATS?! Yeni PR!",
@@ -520,6 +488,9 @@
       "secondary": "#38BDF8",
       "border": "rgba(249, 115, 22, 0.28)",
       "accentGlow": "rgba(249, 115, 22, 0.32)"
-    }
+    },
+    "overlayOpacity": 0.24,
+    "blurPx": 1,
+    "bgPhoto": "./assets/backgrounds/bg-goggins.jpg"
   }
 ]

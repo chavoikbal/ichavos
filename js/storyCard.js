@@ -77,7 +77,7 @@ async function drawBaseBackdrop(ctx, theme) {
   ctx.fillRect(0, 0, W, H);
 
   const customUrl = state.profile.bgSettings?.useCustomPhoto ? getCustomBgUrl() : null;
-  const bgSrc = customUrl || theme.bgImage;
+  const bgSrc = customUrl || theme.bgPhoto || theme.bgImage;
   const bgImg = await loadImage(bgSrc);
   if (bgImg) drawCoverImage(ctx, bgImg, customUrl ? 0.34 : 0.24);
 

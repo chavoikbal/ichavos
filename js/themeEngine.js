@@ -115,8 +115,8 @@ export function applyBackground() {
   if (!imgEl || !overlayEl) return;
 
   const theme = currentThemeObj || getTheme(state.profile.themeId);
-  const themeDefOpacity = Number(theme.bgStyle?.overlayOpacity ?? theme.bgStyle?.opacity ?? DEFAULT_OVERLAY_OPACITY);
-  const themeDefBlur = Number(theme.bgStyle?.blurPx ?? DEFAULT_BLUR_PX);
+  const themeDefOpacity = Number(theme.overlayOpacity ?? theme.bgStyle?.overlayOpacity ?? theme.bgStyle?.opacity ?? DEFAULT_OVERLAY_OPACITY);
+  const themeDefBlur = Number(theme.blurPx ?? theme.bgStyle?.blurPx ?? DEFAULT_BLUR_PX);
   const cfg = state.profile.bgSettings || { useCustomPhoto: false, overlayOpacity: themeDefOpacity, blurPx: themeDefBlur };
   const opacity = clamp(Number(cfg.overlayOpacity ?? themeDefOpacity), 0, 0.92);
   const blurPx = clamp(Number(cfg.blurPx ?? themeDefBlur), 0, 12);
@@ -126,7 +126,7 @@ export function applyBackground() {
   rootStyle.setProperty('--bg-blur', `${blurPx}px`);
 
   const useCustom = !!cfg.useCustomPhoto && !!customBgUrl;
-  const src = useCustom ? customBgUrl : theme.bgImage;
+  const src = useCustom ? customBgUrl : (theme.bgPhoto || theme.bgImage);
 
   if (src) {
     imgEl.style.display = 'block';
@@ -139,7 +139,7 @@ export function applyBackground() {
       imgEl.style.filter = blurPx > 0 ? `blur(${blurPx}px)` : 'none';
     } else {
       const bs = theme.bgStyle || {};
-      imgEl.style.backgroundPosition = bs.position || 'center 25%';
+      imgEl.style.backgroundPosition = bs.position || 'center center';
       imgEl.style.backgroundSize = bs.size || 'cover';
       const photoOpacity = clamp(1 - Math.max(0, opacity - DEFAULT_OVERLAY_OPACITY) * 0.85, 0.25, 1);
       imgEl.style.opacity = String(photoOpacity);
@@ -182,8 +182,8 @@ export function applyTheme(themeId) {
 
 export async function selectTheme(themeId) {
   const theme = getTheme(themeId);
-  const overlayOpacity = Number(theme.bgStyle?.overlayOpacity ?? theme.bgStyle?.opacity ?? DEFAULT_OVERLAY_OPACITY);
-  const blurPx = Number(theme.bgStyle?.blurPx ?? DEFAULT_BLUR_PX);
+  const overlayOpacity = Number(theme.overlayOpacity ?? theme.bgStyle?.overlayOpacity ?? theme.bgStyle?.opacity ?? DEFAULT_OVERLAY_OPACITY);
+  const blurPx = Number(theme.blurPx ?? theme.bgStyle?.blurPx ?? DEFAULT_BLUR_PX);
   await saveProfile({
     themeId,
     bgSettings: {
