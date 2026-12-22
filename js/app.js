@@ -73,6 +73,13 @@ export function navigate(viewId) {
 
 function registerSW() {
   if (!('serviceWorker' in navigator)) return;
+  const hadController = Boolean(navigator.serviceWorker.controller);
+  let reloading = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloading) return;
+    reloading = true;
+    location.reload();
+  });
   const notifyUpdateReady = (worker) => {
     toast('Yeni sürüm önbelleğe alındı.', {
       type: 'info',
@@ -88,6 +95,7 @@ function registerSW() {
     });
   };
   navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' }).then((reg) => {
+    reg.update().catch(() => {});
     if (reg.waiting && navigator.serviceWorker.controller) notifyUpdateReady(reg.waiting);
     reg.addEventListener('updatefound', () => {
       const installing = reg.installing;

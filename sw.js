@@ -1,7 +1,7 @@
 // İchavos — Güvenli Offline-First Service Worker (GitHub Pages alt dizin uyumlu)
 // NOT: Arka plan görselleri (bg-*.jpg) veya veri dosyaları (data/*.json) güncellendiğinde
-// eski cache'in takılı kalmaması için CACHE_VERSION değerini artırın (ör. ichavos-v9 -> ichavos-v10).
-const CACHE_VERSION = 'ichavos-v9';
+// eski cache'in takılı kalmaması için CACHE_VERSION değerini artırın (ör. ichavos-v10 -> ichavos-v11).
+const CACHE_VERSION = 'ichavos-v10';
 
 const CORE_ASSETS = [
   './',
@@ -59,7 +59,13 @@ const OPTIONAL_BACKGROUNDS = [
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_VERSION);
-    await cache.addAll(CORE_ASSETS);
+    await Promise.all(
+      CORE_ASSETS.map(async (url) => {
+        const res = await fetch(url, { cache: 'reload' });
+        if (!res || !res.ok) throw new Error(`Core asset fetch failed: ${url}`);
+        await cache.put(url, res);
+      })
+    );
     // Arka plan görsellerinden biri eksikse bile kurulum ASLA başarısız olmaz
     await Promise.allSettled(
       OPTIONAL_BACKGROUNDS.map(async (url) => {
@@ -91,13 +97,13 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Navigasyon istekleri için cache-first + index.html yedeği
+  // Navigasyon istekleri için network-first + index.html yedeği
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_VERSION);
       const cached = await cache.match('./index.html');
       try {
-        const fresh = await fetch(req);
+        const fresh = await fetch(req, { cache: 'no-cache' });
         if (fresh && fresh.ok) cache.put('./index.html', fresh.clone());
         return fresh;
       } catch (_) {
@@ -107,11 +113,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Statik varlıklar: Cache-first + arka planda tazeleme (stale-while-revalidate)
+  // Statik varlıklar: Cache-first + arka planda tazeleme (HTTP cache atlatarak)
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_VERSION);
     const cached = await cache.match(req, { ignoreSearch: true });
-    const fetchPromise = fetch(req).then((res) => {
+    const fetchPromise = fetch(req, { cache: 'no-cache' }).then((res) => {
       if (res && res.ok && res.type === 'basic') {
         cache.put(req, res.clone());
       }
