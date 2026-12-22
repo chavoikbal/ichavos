@@ -8,7 +8,11 @@
     "mode": "dark",
     "icon": "./assets/icons/icon-192.png",
     "bgImage": null,
-    "bgStyle": null,
+    "bgStyle": {
+      "opacity": 0.24,
+      "overlayOpacity": 0.24,
+      "blurPx": 1
+    },
     "quoteRotationSec": 14,
     "quotes": [
       "Disiplin, motivasyonun bittiği yerde başlar.",
@@ -59,7 +63,11 @@
     "mode": "light",
     "icon": "./assets/icons/icon-192.png",
     "bgImage": null,
-    "bgStyle": null,
+    "bgStyle": {
+      "opacity": 0.24,
+      "overlayOpacity": 0.24,
+      "blurPx": 1
+    },
     "quoteRotationSec": 14,
     "quotes": [
       "Net bir plan, yarı yarıya kazanılmış bir savaştır.",
@@ -111,11 +119,13 @@
     "icon": "./assets/icons/theme-tank.svg",
     "bgImage": "./assets/backgrounds/bg-tank.jpg",
     "bgStyle": {
-      "opacity": 0.46,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.1) saturate(1.12)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(8, 7, 11, 0.90) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(8, 7, 11, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
@@ -168,11 +178,13 @@
     "icon": "./assets/icons/theme-cr7.svg",
     "bgImage": "./assets/backgrounds/bg-cr7.jpg",
     "bgStyle": {
-      "opacity": 0.45,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.08) saturate(1.08)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 20%, rgba(7, 10, 18, 0.90) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 20%, rgba(7, 10, 18, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
@@ -225,11 +237,13 @@
     "icon": "./assets/icons/theme-ronnie.svg",
     "bgImage": "./assets/backgrounds/bg-ronnie.jpg",
     "bgStyle": {
-      "opacity": 0.48,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.12) saturate(1.1)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(10, 8, 6, 0.90) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(10, 8, 6, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
@@ -282,11 +296,13 @@
     "icon": "./assets/icons/theme-tyson.svg",
     "bgImage": "./assets/backgrounds/bg-tyson.jpg",
     "bgStyle": {
-      "opacity": 0.46,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.15) grayscale(0.25)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(7, 7, 9, 0.92) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(7, 7, 9, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
@@ -339,11 +355,13 @@
     "icon": "./assets/icons/theme-ali.svg",
     "bgImage": "./assets/backgrounds/bg-ali.jpg",
     "bgStyle": {
-      "opacity": 0.45,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.08) saturate(1.06)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 20%, rgba(9, 10, 8, 0.90) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 20%, rgba(9, 10, 8, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
@@ -396,11 +414,13 @@
     "icon": "./assets/icons/theme-kobe.svg",
     "bgImage": "./assets/backgrounds/bg-kobe.jpg",
     "bgStyle": {
-      "opacity": 0.46,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.1) saturate(1.12)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(10, 7, 16, 0.91) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(10, 7, 16, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [
@@ -453,11 +473,13 @@
     "icon": "./assets/icons/theme-goggins.svg",
     "bgImage": "./assets/backgrounds/bg-goggins.jpg",
     "bgStyle": {
-      "opacity": 0.46,
+      "opacity": 0.24,
       "position": "center center",
       "size": "cover",
       "filter": "contrast(1.14) saturate(1.06)",
-      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(7, 9, 12, 0.92) 88%)"
+      "vignette": "radial-gradient(circle at 50% 25%, transparent 18%, rgba(7, 9, 12, 0.24) 90%)",
+      "overlayOpacity": 0.24,
+      "blurPx": 1
     },
     "quoteRotationSec": 14,
     "quotes": [

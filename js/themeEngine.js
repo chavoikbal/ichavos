@@ -47,6 +47,9 @@ export async function loadCustomBgAsset() {
 export const hasCustomBg = () => !!customBgUrl;
 export const getCustomBgUrl = () => customBgUrl;
 
+export const DEFAULT_OVERLAY_OPACITY = 0.24;
+export const DEFAULT_BLUR_PX = 1;
+
 export async function saveCustomBgImage(dataUrl) {
   await put('user_assets', { id: 'custom_bg_image', dataUrl, updatedAt: Date.now() });
   customBgUrl = dataUrl;
@@ -57,7 +60,7 @@ export async function saveCustomBgImage(dataUrl) {
 export async function resetCustomBg() {
   try { await del('user_assets', 'custom_bg_image'); } catch (_) { /* yok say */ }
   customBgUrl = null;
-  await saveProfile({ bgSettings: { useCustomPhoto: false, overlayOpacity: 0, blurPx: 0 } });
+  await saveProfile({ bgSettings: { useCustomPhoto: false, overlayOpacity: DEFAULT_OVERLAY_OPACITY, blurPx: DEFAULT_BLUR_PX } });
   applyBackground();
 }
 
@@ -112,9 +115,11 @@ export function applyBackground() {
   if (!imgEl || !overlayEl) return;
 
   const theme = currentThemeObj || getTheme(state.profile.themeId);
-  const cfg = state.profile.bgSettings || { useCustomPhoto: false, overlayOpacity: 0, blurPx: 0 };
-  const opacity = clamp(Number(cfg.overlayOpacity ?? 0), 0, 0.92);
-  const blurPx = clamp(Number(cfg.blurPx ?? 0), 0, 12);
+  const themeDefOpacity = Number(theme.bgStyle?.overlayOpacity ?? theme.bgStyle?.opacity ?? DEFAULT_OVERLAY_OPACITY);
+  const themeDefBlur = Number(theme.bgStyle?.blurPx ?? DEFAULT_BLUR_PX);
+  const cfg = state.profile.bgSettings || { useCustomPhoto: false, overlayOpacity: themeDefOpacity, blurPx: themeDefBlur };
+  const opacity = clamp(Number(cfg.overlayOpacity ?? themeDefOpacity), 0, 0.92);
+  const blurPx = clamp(Number(cfg.blurPx ?? themeDefBlur), 0, 12);
 
   const rootStyle = document.documentElement.style;
   rootStyle.setProperty('--bg-overlay-opacity', String(opacity));
@@ -136,7 +141,7 @@ export function applyBackground() {
       const bs = theme.bgStyle || {};
       imgEl.style.backgroundPosition = bs.position || 'center 25%';
       imgEl.style.backgroundSize = bs.size || 'cover';
-      const photoOpacity = clamp(1 - opacity * 0.85, 0.15, 1);
+      const photoOpacity = clamp(1 - Math.max(0, opacity - DEFAULT_OVERLAY_OPACITY) * 0.85, 0.25, 1);
       imgEl.style.opacity = String(photoOpacity);
       rootStyle.setProperty('--bg-photo-opacity', String(photoOpacity));
       const baseFilter = bs.filter ? `${bs.filter} ` : '';
@@ -156,19 +161,14 @@ export function applyBackground() {
     rootStyle.setProperty('--bg-photo-opacity', '1');
   }
 
-  // Vinyet + Karartma katmanı (0% iken karartma uygulanmaz)
+  // Vinyet + Karartma katmanı
   if (opacity <= 0) {
     overlayEl.style.background = 'none';
     return;
   }
-  const p = theme.palette;
-  const tint = theme.mode === 'light'
-    ? `rgba(245, 243, 244, ${opacity})`
-    : `rgba(8, 7, 11, ${opacity})`;
-  const vig = !useCustom && theme.bgStyle?.vignette
-    ? theme.bgStyle.vignette
-    : `radial-gradient(ellipse at 50% 25%, transparent 0%, ${p.bg} 95%)`;
-  overlayEl.style.background = `${vig}, linear-gradient(${tint}, ${tint})`;
+  const rgb = theme.mode === 'light' ? '245, 243, 244' : '8, 7, 11';
+  const centerAlpha = +(opacity * 0.65).toFixed(3);
+  overlayEl.style.background = `radial-gradient(ellipse at 50% 25%, rgba(${rgb}, ${centerAlpha}) 0%, rgba(${rgb}, ${opacity}) 92%)`;
 }
 
 export function applyTheme(themeId) {
@@ -181,7 +181,17 @@ export function applyTheme(themeId) {
 }
 
 export async function selectTheme(themeId) {
-  await saveProfile({ themeId });
+  const theme = getTheme(themeId);
+  const overlayOpacity = Number(theme.bgStyle?.overlayOpacity ?? theme.bgStyle?.opacity ?? DEFAULT_OVERLAY_OPACITY);
+  const blurPx = Number(theme.bgStyle?.blurPx ?? DEFAULT_BLUR_PX);
+  await saveProfile({
+    themeId,
+    bgSettings: {
+      ...state.profile.bgSettings,
+      overlayOpacity,
+      blurPx
+    }
+  });
   return applyTheme(themeId);
 }
 

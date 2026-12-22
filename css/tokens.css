@@ -27,10 +27,10 @@
   --radius-lg: 22px;
   --radius-pill: 999px;
 
-  --bg-overlay-opacity: 0;
+  --bg-overlay-opacity: 0.24;
   --bg-photo-opacity: 1;
-  --bg-blur: 0px;
-  --glass-blur: 0px;
+  --bg-blur: 1px;
+  --glass-blur: 1px;
   --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.18);
   --frame-max: 480px;
   --top-h: 56px;

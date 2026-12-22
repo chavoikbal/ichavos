@@ -143,7 +143,7 @@ export const FALLBACK_THEME = {
   mode: 'dark',
   icon: './assets/icons/icon-192.png',
   bgImage: null,
-  bgStyle: null,
+  bgStyle: { opacity: 0.24, blurPx: 1 },
   quoteRotationSec: 14,
   quotes: ['Disiplin, motivasyonun bittiği yerde başlar.', 'Bugün yaptığın, yarın olduğun kişidir.'],
   prMessages: ['Yeni rekor! Sınırını yeniden çizdin.'],

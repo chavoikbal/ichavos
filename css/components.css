@@ -3,8 +3,8 @@
 /* Cam efektli kart */
 .card-glass {
   background: var(--bg-card, var(--surface));
-  backdrop-filter: blur(var(--glass-blur, 0px));
-  -webkit-backdrop-filter: blur(var(--glass-blur, 0px));
+  backdrop-filter: blur(var(--glass-blur, 1px));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 1px));
   border: 1px solid var(--border, rgba(255, 255, 255, 0.15));
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
@@ -12,7 +12,9 @@
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
 }
 
-html[data-mode="light"] .card-glass {
+html[data-mode="light"] .card-glass,
+html[data-mode="light"] .setup-banner,
+html[data-mode="light"] .suggest-cta {
   text-shadow: none;
 }
 
@@ -165,8 +167,9 @@ html[data-mode="light"] .card-glass {
   gap: 8px;
   padding: 10px 12px;
   border-radius: var(--radius-md);
-  background: var(--surface-alt);
-  border: 1px dashed var(--primary);
+  background: var(--bg-card, var(--surface));
+  border: 1px solid var(--border);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
   font-size: 13px;
 }
 .setup-banner-link {
@@ -338,8 +341,11 @@ html[data-mode="light"] .card-glass {
 .suggest-cta {
   width: 100%;
   justify-content: space-between;
-  border: 1px dashed var(--primary);
-  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  background: var(--bg-card, var(--surface));
+  backdrop-filter: blur(var(--glass-blur, 1px));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 1px));
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
   color: var(--text);
 }
 .suggest-row {
@@ -660,8 +666,8 @@ textarea.input { resize: vertical; min-height: 76px; }
   inset: 0;
   z-index: 60;
   background: rgba(0, 0, 0, 0.62);
-  backdrop-filter: blur(0px);
-  -webkit-backdrop-filter: blur(0px);
+  backdrop-filter: blur(var(--glass-blur, 1px));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 1px));
   display: flex;
   align-items: flex-end;
   justify-content: center;
