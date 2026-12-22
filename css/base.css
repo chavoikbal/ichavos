@@ -1,0 +1,217 @@
+/* İchavos — Reset, tipografi, mobil ergonomi ve 480px masaüstü çerçevesi */
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #050408;
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  scroll-padding-top: calc(var(--top-h) + 18px + env(safe-area-inset-top, 0px));
+  scroll-padding-bottom: calc(var(--nav-h) + 28px + env(safe-area-inset-bottom, 0px));
+}
+
+html[data-mode="light"] body {
+  background: #E8E5E7;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Sabit arka plan katmanları (tüm 5 sekmede aktif) */
+#bg-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--bg);
+}
+
+#bg-photo {
+  position: absolute;
+  inset: -16px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 25%;
+  transition: opacity 0.35s ease, filter 0.25s ease;
+  display: none;
+}
+
+#bg-overlay {
+  position: absolute;
+  inset: 0;
+  transition: background 0.3s ease;
+}
+
+/* Mobil tam genişlik, masaüstünde max-width: 480px ortalanmış çerçeve */
+#app-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100dvh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (min-width: 520px) {
+  #bg-layer {
+    left: 50%;
+    right: auto;
+    width: var(--frame-max);
+    transform: translateX(-50%);
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+  }
+  #app-frame {
+    max-width: var(--frame-max);
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.55);
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+  }
+}
+
+/* Üst çubuk */
+.top-bar {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  height: var(--top-h);
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--surface);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.brand-logo {
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.view-root {
+  flex: 1;
+  padding: 12px 14px calc(var(--nav-h) + 28px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  outline: none;
+}
+
+/* Sabit alt sekme çubuğu (masaüstünde de 480px ortalanmış) */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: var(--frame-max);
+  z-index: 25;
+  min-height: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px));
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border);
+}
+
+.nav-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 44px;
+  padding: 6px 2px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.18s ease, transform 0.12s ease;
+}
+
+.nav-btn.active {
+  color: var(--primary);
+}
+
+.nav-btn:active {
+  transform: scale(0.94);
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+  scroll-margin-top: calc(var(--top-h) + 18px + env(safe-area-inset-top, 0px));
+  scroll-margin-bottom: calc(var(--nav-h) + 28px + env(safe-area-inset-bottom, 0px));
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 0.6;
+}
+
+.boot-loader {
+  margin: 60px auto;
+  text-align: center;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.small {
+  font-size: 12.5px;
+}
+
+[hidden] {
+  display: none !important;
+}

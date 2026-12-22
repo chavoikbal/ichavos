@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#26111B"/>
+      <stop offset="55%" stop-color="#110D14"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </radialGradient>
+    <linearGradient id="crimsonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="45%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E4DCE8"/>
+      <stop offset="100%" stop-color="#A9A2B0"/>
+    </linearGradient>
+    <linearGradient id="goldSpark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#FFB703"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Canvas -->
+  <rect width="512" height="512" rx="108" fill="url(#bgGlow)"/>
+  <rect x="20" y="20" width="472" height="472" rx="92" stroke="#E11D48" stroke-opacity="0.24" stroke-width="3"/>
+
+  <!-- Subtle Geometric Energy Ring -->
+  <circle cx="256" cy="264" r="168" stroke="url(#crimsonGrad)" stroke-opacity="0.26" stroke-width="4" stroke-dasharray="18 12"/>
+  <circle cx="256" cy="264" r="142" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="2"/>
+
+  <!-- Stylized Turkish "İ" — Sharp Athletic Monolith -->
+  <!-- Base Pedestal / Serif -->
+  <polygon points="184,388 328,388 314,412 198,412" fill="url(#steelGrad)"/>
+  <!-- Main Vertical Pillar with Dynamic Cut -->
+  <polygon points="220,204 292,190 292,388 220,388" fill="url(#steelGrad)"/>
+  <!-- Crimson Kinetic Slash Accent on Pillar -->
+  <polygon points="220,256 292,226 292,258 220,288" fill="url(#crimsonGrad)"/>
+  <!-- Top Serif Accent -->
+  <polygon points="196,196 312,174 304,198 204,214" fill="url(#steelGrad)"/>
+
+  <!-- Turkish "İ" Dot — Diamond Crimson + Gold Core -->
+  <polygon points="256,88 292,124 256,160 220,124" fill="url(#crimsonGrad)"/>
+  <polygon points="256,106 274,124 256,142 238,124" fill="url(#goldSpark)"/>
+</svg>

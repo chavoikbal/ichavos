@@ -1,0 +1,3296 @@
+[
+  {
+    "id": "ex_box_heavy_bag",
+    "name": "Kum Torbası Çalışması",
+    "aliases": [
+      "kum torbasi",
+      "heavy bag",
+      "torba"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 8.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_shadow",
+    "name": "Gölge Boksu",
+    "aliases": [
+      "golge boksu",
+      "shadow boxing",
+      "ayna karsisi boks"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 6.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_mitts",
+    "name": "Lapa (Mitt) Çalışması",
+    "aliases": [
+      "lapa",
+      "mitt calismasi",
+      "pad work",
+      "lapaci"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 8.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_jump_rope",
+    "name": "İp Atlama (Boks)",
+    "aliases": [
+      "ip atlama",
+      "boks ip atlama",
+      "jump rope"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 10.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_sparring",
+    "name": "Sparring (Kontrollü Maç)",
+    "aliases": [
+      "sparring",
+      "ring sparring",
+      "boks maci"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 9.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_speed_bag",
+    "name": "Armut Torbası (Speed Bag)",
+    "aliases": [
+      "armut torbasi",
+      "speed bag",
+      "hiz torbasi"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 6.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_double_end_bag",
+    "name": "Çift Uçlu Top (Double End Bag)",
+    "aliases": [
+      "cift uclu top",
+      "double end bag",
+      "refleks topu"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_aqua_bag",
+    "name": "Su Torbası (Aqua Bag) Çalışması",
+    "aliases": [
+      "su torbasi",
+      "aqua bag"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 8.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_wall_bag",
+    "name": "Duvar Torbası (Uppercut / Kroşe)",
+    "aliases": [
+      "duvar torbasi",
+      "wall bag",
+      "aparkat torbasi"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_slip_bag",
+    "name": "Sarkaç / Kaçış Topu (Slip Bag)",
+    "aliases": [
+      "kacis topu",
+      "slip bag",
+      "maize bag"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 6.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_cobra_bag",
+    "name": "Kobra Refleks Torbası",
+    "aliases": [
+      "kobra torbasi",
+      "cobra bag",
+      "reflex bag"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_footwork_drills",
+    "name": "Boks Ayak Oyunu (Footwork)",
+    "aliases": [
+      "ayak oyunu",
+      "footwork",
+      "boks adimlama"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_ladder_drills",
+    "name": "Boks Çeviklik Merdiveni",
+    "aliases": [
+      "ceviklik merdiveni",
+      "agility ladder boks"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_defense_drills",
+    "name": "Savunma & Eskiv (Slip / Bob & Weave)",
+    "aliases": [
+      "eskiv",
+      "savunma drili",
+      "bob and weave"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 6.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_combo_drills",
+    "name": "Kombinasyon Tekrarı (Partnerli)",
+    "aliases": [
+      "kombinasyon calismasi",
+      "boks kombinasyon"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_body_sparring",
+    "name": "Gövde Sparring (Body Sparring)",
+    "aliases": [
+      "govde sparring",
+      "body sparring"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 8.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_clinch_work",
+    "name": "Yakın Mesafe / Clinch Çalışması",
+    "aliases": [
+      "clinch",
+      "yakin mesafe boks"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 8.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_tabata_bag",
+    "name": "Kum Torbası İnterval (Tabata / HIIT)",
+    "aliases": [
+      "torba interval",
+      "tabata boks",
+      "hiit kum torbasi"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 10.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_tire_hit",
+    "name": "Balyozla Lastik Vurma",
+    "aliases": [
+      "balyoz lastik",
+      "sledgehammer tire"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 9.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_medicine_ball_slam",
+    "name": "Sağlık Topu Yere Vurma (Boxer Slam)",
+    "aliases": [
+      "saglik topu boks",
+      "medicine ball slam"
+    ],
+    "category": "boks",
+    "muscleGroup": "core",
+    "trackingType": "rounds_or_time",
+    "met": 8.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_medball_rotational",
+    "name": "Sağlık Topu Rotasyonel Atış",
+    "aliases": [
+      "rotasyonel atis",
+      "boks bel rotasyonu"
+    ],
+    "category": "boks",
+    "muscleGroup": "core",
+    "trackingType": "rounds_or_time",
+    "met": 7.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_core_conditioning",
+    "name": "Boksör Karın / Darbe Dayanıklılığı",
+    "aliases": [
+      "boksor karin",
+      "darbe dayanikliligi",
+      "boxer core"
+    ],
+    "category": "boks",
+    "muscleGroup": "core",
+    "trackingType": "rounds_or_time",
+    "met": 6.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_russian_twist_punch",
+    "name": "Yumruklu Mekik / Core Rotasyon",
+    "aliases": [
+      "yumruklu mekik",
+      "boks mekik"
+    ],
+    "category": "boks",
+    "muscleGroup": "core",
+    "trackingType": "rounds_or_time",
+    "met": 6.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_neck_bridge_iso",
+    "name": "Boksör Boyun İzometrik Dayanıklılık",
+    "aliases": [
+      "boksor boyun",
+      "boyun izometrik"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_weighted_shadow",
+    "name": "Hafif Dambıllı Gölge Boksu",
+    "aliases": [
+      "dambilli golge boksu",
+      "agirlikli golge boksu"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_resistance_band_punch",
+    "name": "Direnç Lastiği ile Yumruk Serisi",
+    "aliases": [
+      "lastikle yumruk",
+      "direnc bandi boks"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 6.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_southpaw_drills",
+    "name": "Ters Gard (Southpaw) Geçiş Drili",
+    "aliases": [
+      "ters gard",
+      "southpaw dril"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 6.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_corner_work",
+    "name": "Köşe Çıkışı & Ring Kontrolü Drili",
+    "aliases": [
+      "ring kontrolu",
+      "kose cikisi"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 7.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_kickbox_bag",
+    "name": "Kickboks / Muay Thai Kum Torbası",
+    "aliases": [
+      "kickboks torba",
+      "muay thai kum torbasi",
+      "tekme yumruk"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 8.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_box_pad_kickbox",
+    "name": "Kickboks Pao / Lapa Çalışması",
+    "aliases": [
+      "pao calismasi",
+      "kickboks lapa"
+    ],
+    "category": "boks",
+    "muscleGroup": "tam_vucut",
+    "trackingType": "rounds_or_time",
+    "met": 9.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_bench_press",
+    "name": "Bench Press (Barbell)",
+    "aliases": [
+      "bench press",
+      "gogus press",
+      "barbell bench press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_incline_bench_press",
+    "name": "Incline Bench Press (Üst Göğüs Barbell)",
+    "aliases": [
+      "incline bench press",
+      "ust gogus barbell"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_decline_bench_press",
+    "name": "Decline Bench Press (Alt Göğüs)",
+    "aliases": [
+      "decline bench",
+      "alt gogus press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_db_bench_press",
+    "name": "Dumbbell Bench Press",
+    "aliases": [
+      "dumbbell bench press",
+      "dambilla gogus press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_incline_db_press",
+    "name": "Incline Dumbbell Press",
+    "aliases": [
+      "incline dumbbell press",
+      "ust gogus dambil"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_db_fly",
+    "name": "Dumbbell Fly (Göğüs Açış)",
+    "aliases": [
+      "dumbbell fly",
+      "gogus acis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_incline_db_fly",
+    "name": "Incline Dumbbell Fly",
+    "aliases": [
+      "incline fly",
+      "ust gogus acis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_crossover",
+    "name": "Cable Crossover (Kablo Sıkıştırma)",
+    "aliases": [
+      "cable crossover",
+      "kablo gogus"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pec_deck",
+    "name": "Pec Deck / Butterfly Makinesi",
+    "aliases": [
+      "pec deck",
+      "butterfly",
+      "kelebek makinesi"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_chest_press_machine",
+    "name": "Chest Press Makinesi",
+    "aliases": [
+      "chest press",
+      "gogus makinesi"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pushup",
+    "name": "Şınav (Klasik)",
+    "aliases": [
+      "sinav",
+      "push up",
+      "pushup"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_chest_dips",
+    "name": "Göğüs Dips (Öne Eğik)",
+    "aliases": [
+      "gogus dips",
+      "chest dips",
+      "paralel bar dips"
+    ],
+    "category": "fitness",
+    "muscleGroup": "gogus",
+    "trackingType": "sets_reps_weight",
+    "met": 5.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pullup",
+    "name": "Barfiks (Geniş Tutuş / Pull-Up)",
+    "aliases": [
+      "barfiks",
+      "pull up",
+      "pullup"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 6.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_chinup",
+    "name": "Dar Ters Tutuş Barfiks (Chin-Up)",
+    "aliases": [
+      "chin up",
+      "dar barfiks",
+      "ters tutus barfiks"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_lat_pulldown",
+    "name": "Lat Pulldown (Sırta Çekiş)",
+    "aliases": [
+      "lat pulldown",
+      "pulldown",
+      "sirt cekis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_close_grip_pulldown",
+    "name": "Close Grip Lat Pulldown (V-Bar)",
+    "aliases": [
+      "dar tutus pulldown",
+      "v bar pulldown"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_barbell_row",
+    "name": "Barbell Row (Bent-Over Row)",
+    "aliases": [
+      "barbell row",
+      "bent over row",
+      "egilerek bar cekis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pendlay_row",
+    "name": "Pendlay Row",
+    "aliases": [
+      "pendlay row",
+      "yerden bar cekis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_seated_cable_row",
+    "name": "Seated Cable Row (Oturarak Kürek)",
+    "aliases": [
+      "seated row",
+      "cable row",
+      "oturarak kurek"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_one_arm_db_row",
+    "name": "Tek Kol Dumbbell Row",
+    "aliases": [
+      "dumbbell row",
+      "tek kol sirt",
+      "one arm row"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_t_bar_row",
+    "name": "T-Bar Row",
+    "aliases": [
+      "t bar row",
+      "tbar row"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 5.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_deadlift",
+    "name": "Deadlift (Klasik Yerden Kaldırış)",
+    "aliases": [
+      "deadlift",
+      "conventional deadlift"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 6.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_straight_arm_pulldown",
+    "name": "Straight-Arm Pulldown (Kablo)",
+    "aliases": [
+      "straight arm pulldown",
+      "duz kol pulldown"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_back_extension",
+    "name": "Hyperextension (Bel Açma / Sırt)",
+    "aliases": [
+      "hyperextension",
+      "bel acma",
+      "back extension"
+    ],
+    "category": "fitness",
+    "muscleGroup": "sirt",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_overhead_press",
+    "name": "Overhead Press (Barbell Military Press)",
+    "aliases": [
+      "overhead press",
+      "ohp",
+      "military press",
+      "omuz press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_db_shoulder_press",
+    "name": "Dumbbell Shoulder Press (Oturarak)",
+    "aliases": [
+      "dumbbell shoulder press",
+      "dambil omuz press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_arnold_press",
+    "name": "Arnold Press",
+    "aliases": [
+      "arnold press",
+      "arnold omuz"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_machine_shoulder_press",
+    "name": "Shoulder Press Makinesi",
+    "aliases": [
+      "shoulder press makinesi",
+      "makine omuz press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_lateral_raise",
+    "name": "Lateral Raise (Yana Açış Dumbbell)",
+    "aliases": [
+      "lateral raise",
+      "yana acis",
+      "side raise"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_lateral_raise",
+    "name": "Cable Lateral Raise (Tek Kol)",
+    "aliases": [
+      "cable lateral raise",
+      "kablo yana acis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_front_raise",
+    "name": "Front Raise (Öne Kaldırış)",
+    "aliases": [
+      "front raise",
+      "one acis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_rear_delt_fly",
+    "name": "Rear Delt Fly (Arka Omuz Açış)",
+    "aliases": [
+      "rear delt fly",
+      "arka omuz",
+      "reverse fly"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_face_pull",
+    "name": "Face Pull (Arka Omuz & Rotator)",
+    "aliases": [
+      "face pull",
+      "kablo yuze cekis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_upright_row",
+    "name": "Upright Row (Barbell / Kablo)",
+    "aliases": [
+      "upright row",
+      "ceneye cekis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_barbell_shrug",
+    "name": "Barbell Shrug (Trapez Silkmek)",
+    "aliases": [
+      "shrug",
+      "barbell shrug",
+      "trapez"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pike_pushup",
+    "name": "Pike Push-Up (Vücut Ağırlığı Omuz)",
+    "aliases": [
+      "pike push up",
+      "omuz sinavi"
+    ],
+    "category": "fitness",
+    "muscleGroup": "omuz",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_barbell_curl",
+    "name": "Barbell Biceps Curl",
+    "aliases": [
+      "barbell curl",
+      "biceps curl",
+      "bar curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_ez_bar_curl",
+    "name": "EZ-Bar Curl (Z-Bar Biceps)",
+    "aliases": [
+      "ez bar curl",
+      "z bar curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_dumbbell_curl",
+    "name": "Dumbbell Curl (Ayakta)",
+    "aliases": [
+      "dumbbell curl",
+      "dambil curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hammer_curl",
+    "name": "Hammer Curl (Çekiç Tutuş)",
+    "aliases": [
+      "hammer curl",
+      "cekic curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_incline_db_curl",
+    "name": "Incline Dumbbell Curl",
+    "aliases": [
+      "incline curl",
+      "egik sehpa curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_preacher_curl",
+    "name": "Preacher Curl (Scott Sehpası)",
+    "aliases": [
+      "preacher curl",
+      "scott curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_concentration_curl",
+    "name": "Concentration Curl",
+    "aliases": [
+      "concentration curl",
+      "konsantrasyon curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_curl",
+    "name": "Cable Biceps Curl",
+    "aliases": [
+      "cable curl",
+      "kablo curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_spider_curl",
+    "name": "Spider Curl",
+    "aliases": [
+      "spider curl",
+      "egik sehpa on kol curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_reverse_curl",
+    "name": "Reverse Barbell Curl (Brachioradialis)",
+    "aliases": [
+      "reverse curl",
+      "ters tutus curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "biceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_triceps_pushdown",
+    "name": "Triceps Rope / Bar Pushdown",
+    "aliases": [
+      "triceps pushdown",
+      "rope pushdown",
+      "kablo arka kol"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_skull_crusher",
+    "name": "Skull Crusher (Lying Triceps Extension)",
+    "aliases": [
+      "skull crusher",
+      "alna indiris",
+      "lying triceps"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_overhead_triceps_ext",
+    "name": "Overhead Dumbbell Triceps Extension",
+    "aliases": [
+      "overhead triceps",
+      "enseye triceps"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_overhead_ext",
+    "name": "Cable Overhead Triceps Extension (Halat)",
+    "aliases": [
+      "kablo overhead triceps",
+      "halat enseye"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_close_grip_bench",
+    "name": "Close-Grip Bench Press (Dar Tutuş)",
+    "aliases": [
+      "close grip bench",
+      "dar bench press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_triceps_dips",
+    "name": "Bench Dips / Dik Triceps Dips",
+    "aliases": [
+      "triceps dips",
+      "bench dips",
+      "arka kol dips"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_triceps_kickback",
+    "name": "Dumbbell Triceps Kickback",
+    "aliases": [
+      "triceps kickback",
+      "kickback"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_single_arm_pushdown",
+    "name": "Tek Kol Ters Tutuş Pushdown",
+    "aliases": [
+      "tek kol pushdown",
+      "reverse pushdown"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_diamond_pushup",
+    "name": "Elmas Şınav (Diamond Push-Up)",
+    "aliases": [
+      "elmas sinav",
+      "diamond pushup"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_jm_press",
+    "name": "JM Press",
+    "aliases": [
+      "jm press",
+      "barbell jm press"
+    ],
+    "category": "fitness",
+    "muscleGroup": "triceps",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_wrist_curl",
+    "name": "Barbell / Dumbbell Wrist Curl (Bilek İçe)",
+    "aliases": [
+      "wrist curl",
+      "bilek bukum",
+      "onkol curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 3.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_reverse_wrist_curl",
+    "name": "Reverse Wrist Curl (Bilek Dışa)",
+    "aliases": [
+      "reverse wrist curl",
+      "ters bilek"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 3.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_farmers_walk",
+    "name": "Farmer's Walk (Ağır Yürüyüş)",
+    "aliases": [
+      "farmers walk",
+      "ciftci yuruyusu",
+      "agirlik tasima"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 6.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_dead_hang",
+    "name": "Barfikste Asılı Kalma (Dead Hang)",
+    "aliases": [
+      "dead hang",
+      "asili kalma"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 3.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_plate_pinch",
+    "name": "Plaka Sıkıştırma Tutuşu (Plate Pinch)",
+    "aliases": [
+      "plate pinch",
+      "plaka tutus"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 3.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_wrist_roller",
+    "name": "Bilek Makarası (Wrist Roller)",
+    "aliases": [
+      "wrist roller",
+      "bilek makarasi"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_zottman_curl",
+    "name": "Zottman Curl",
+    "aliases": [
+      "zottman curl",
+      "rotasyonlu dambil curl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_towel_hang",
+    "name": "Havlu ile Barfiks / Tutuş",
+    "aliases": [
+      "havlu barfiks",
+      "towel hang"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_gripper_crush",
+    "name": "El Yayı / Kavrama Sıkıştırma",
+    "aliases": [
+      "el yayi",
+      "hand gripper"
+    ],
+    "category": "fitness",
+    "muscleGroup": "onkol",
+    "trackingType": "sets_reps_weight",
+    "met": 3.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_back_squat",
+    "name": "Barbell Back Squat",
+    "aliases": [
+      "squat",
+      "back squat",
+      "barbell squat"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 6.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_front_squat",
+    "name": "Front Squat (Ön Squat)",
+    "aliases": [
+      "front squat",
+      "on squat"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 6.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_goblet_squat",
+    "name": "Goblet Squat (Dumbbell / Kettlebell)",
+    "aliases": [
+      "goblet squat",
+      "dambil squat"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_leg_press",
+    "name": "Leg Press (45° Makine)",
+    "aliases": [
+      "leg press",
+      "bacak itis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hack_squat",
+    "name": "Hack Squat Makinesi",
+    "aliases": [
+      "hack squat",
+      "makine hack squat"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_bulgarian_split_squat",
+    "name": "Bulgarian Split Squat",
+    "aliases": [
+      "bulgarian split squat",
+      "tek bacak squat"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_walking_lunge",
+    "name": "Walking Lunge (Adımlama Lunge)",
+    "aliases": [
+      "lunge",
+      "walking lunge",
+      "adimlama"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_reverse_lunge",
+    "name": "Reverse Lunge (Geriye Lunge)",
+    "aliases": [
+      "reverse lunge",
+      "geriye lunge"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_leg_extension",
+    "name": "Leg Extension (Ön Bacak Makinesi)",
+    "aliases": [
+      "leg extension",
+      "on bacak"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_lying_leg_curl",
+    "name": "Lying Leg Curl (Yatarak Arka Bacak)",
+    "aliases": [
+      "leg curl",
+      "lying leg curl",
+      "arka bacak"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_seated_leg_curl",
+    "name": "Seated Leg Curl (Oturarak Arka Bacak)",
+    "aliases": [
+      "seated leg curl",
+      "oturarak arka bacak"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_romanian_deadlift",
+    "name": "Romanian Deadlift (RDL)",
+    "aliases": [
+      "romanian deadlift",
+      "rdl",
+      "stiff leg deadlift"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_sumo_squat",
+    "name": "Sumo Squat (Geniş Duruş)",
+    "aliases": [
+      "sumo squat",
+      "genis squat"
+    ],
+    "category": "fitness",
+    "muscleGroup": "bacak",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hip_thrust",
+    "name": "Barbell Hip Thrust",
+    "aliases": [
+      "hip thrust",
+      "kalca itis",
+      "barbell hip thrust"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 5.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_glute_bridge",
+    "name": "Glute Bridge (Köprü)",
+    "aliases": [
+      "glute bridge",
+      "kalca koprusu"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_sumo_deadlift",
+    "name": "Sumo Deadlift",
+    "aliases": [
+      "sumo deadlift",
+      "genis durus deadlift"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 6.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_kickback",
+    "name": "Cable Glute Kickback",
+    "aliases": [
+      "cable kickback",
+      "kablo kalca"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hip_abduction",
+    "name": "Hip Abduction Makinesi (Dışa Açış)",
+    "aliases": [
+      "hip abduction",
+      "kalca dis acis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hip_adduction",
+    "name": "Hip Adduction Makinesi (İçe Sıkıştırma)",
+    "aliases": [
+      "hip adduction",
+      "ic bacak"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_step_up",
+    "name": "Dumbbell Step-Up (Kutuya Çıkış)",
+    "aliases": [
+      "step up",
+      "kutuya cikis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 5.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_single_leg_rdl",
+    "name": "Tek Bacak Romanian Deadlift",
+    "aliases": [
+      "single leg rdl",
+      "tek bacak rdl"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 5.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_pull_through",
+    "name": "Cable Pull-Through",
+    "aliases": [
+      "pull through",
+      "cable pull through"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 4.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_frog_pump",
+    "name": "Frog Pump (Kurbağa Kalça İtiş)",
+    "aliases": [
+      "frog pump",
+      "kurbaga kalca itis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalca",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_standing_calf_raise",
+    "name": "Standing Calf Raise (Ayakta Kalf)",
+    "aliases": [
+      "standing calf raise",
+      "ayakta kalf",
+      "calf raise"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_seated_calf_raise",
+    "name": "Seated Calf Raise (Oturarak Kalf)",
+    "aliases": [
+      "seated calf raise",
+      "oturarak kalf"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 3.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_leg_press_calf",
+    "name": "Leg Press Makinesinde Kalf İtiş",
+    "aliases": [
+      "leg press calf",
+      "makine kalf"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_smith_calf_raise",
+    "name": "Smith Machine Calf Raise",
+    "aliases": [
+      "smith calf raise",
+      "smith machine kalf"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_single_leg_calf",
+    "name": "Tek Bacak Kalf Raise",
+    "aliases": [
+      "tek bacak kalf",
+      "single leg calf raise"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 3.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_donkey_calf_raise",
+    "name": "Donkey Calf Raise",
+    "aliases": [
+      "donkey calf raise",
+      "egik kalf raise"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_tibialis_raise",
+    "name": "Tibialis Raise (Ön Kaval Kası)",
+    "aliases": [
+      "tibialis raise",
+      "on kaval"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 3.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pogo_hops",
+    "name": "Kalf Zıplaması (Pogo Hops)",
+    "aliases": [
+      "pogo hops",
+      "kalf ziplama"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 6.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_dumbbell_calf_raise",
+    "name": "Dumbbell ile Ayakta Kalf Raise",
+    "aliases": [
+      "dambil kalf",
+      "dumbbell calf raise"
+    ],
+    "category": "fitness",
+    "muscleGroup": "kalf",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_plank",
+    "name": "Plank (İzometrik Core)",
+    "aliases": [
+      "plank",
+      "on kol plank"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_side_plank",
+    "name": "Side Plank (Yan Plank)",
+    "aliases": [
+      "side plank",
+      "yan plank"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_crunch",
+    "name": "Mekik (Klasik Crunch)",
+    "aliases": [
+      "mekik",
+      "crunch",
+      "karin mekik"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hanging_leg_raise",
+    "name": "Hanging Leg Raise (Barfikste Bacak Kaldırma)",
+    "aliases": [
+      "hanging leg raise",
+      "asili bacak kaldirma"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_captains_chair_raise",
+    "name": "Captain's Chair Knee / Leg Raise",
+    "aliases": [
+      "diz cekme",
+      "knee raise",
+      "dips aleti karin"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_cable_crunch",
+    "name": "Cable Crunch (Kablo ile Mekik)",
+    "aliases": [
+      "cable crunch",
+      "kablo mekik"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_ab_wheel_rollout",
+    "name": "Ab Wheel Rollout (Karın Tekerleği)",
+    "aliases": [
+      "ab wheel",
+      "karin tekerlegi",
+      "rollout"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 5.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_russian_twist",
+    "name": "Russian Twist (Ağırlıklı / Sade)",
+    "aliases": [
+      "russian twist",
+      "yan karin rotasyon"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_bicycle_crunch",
+    "name": "Bisiklet Mekik (Bicycle Crunch)",
+    "aliases": [
+      "bisiklet mekik",
+      "bicycle crunch"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_leg_raise_floor",
+    "name": "Yerde Bacak Kaldırma (Lying Leg Raise)",
+    "aliases": [
+      "lying leg raise",
+      "yerde bacak kaldirma"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_pallof_press",
+    "name": "Pallof Press (Kablo Anti-Rotasyon)",
+    "aliases": [
+      "pallof press",
+      "anti rotasyon"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_decline_situp",
+    "name": "Decline Sit-Up (Eğik Sehpa Mekik)",
+    "aliases": [
+      "decline sit up",
+      "egik sehpa mekik"
+    ],
+    "category": "fitness",
+    "muscleGroup": "core",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_neck_flexion_plate",
+    "name": "Ağırlık Plakalı Boyun Öne Bükme (Neck Flexion)",
+    "aliases": [
+      "neck flexion",
+      "boyun one egme",
+      "boyun calismasi"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_neck_extension_plate",
+    "name": "Ağırlık Plakalı Boyun Geriye İtiş (Neck Extension)",
+    "aliases": [
+      "neck extension",
+      "boyun arka"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_neck_lateral_flexion",
+    "name": "Yan Boyun Bükme (Lateral Neck Flexion)",
+    "aliases": [
+      "yan boyun",
+      "lateral neck flexion"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_neck_harness_ext",
+    "name": "Boyun Kemeri (Neck Harness) Extension",
+    "aliases": [
+      "neck harness",
+      "boyun kemeri"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_wrestler_bridge",
+    "name": "Güreşçi Köprüsü (Wrestler's Neck Bridge)",
+    "aliases": [
+      "guresci koprusu",
+      "wrestler bridge",
+      "boyun koprusu"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 4.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_front_neck_bridge",
+    "name": "Ön Boyun Köprüsü (Front Bridge)",
+    "aliases": [
+      "on boyun koprusu",
+      "front bridge"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 4.6,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_band_neck_iso",
+    "name": "Direnç Bandı ile 4 Yönlü Boyun İzometrik",
+    "aliases": [
+      "band boyun",
+      "boyun direnc bandi"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.4,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_manual_neck_iso",
+    "name": "El Direnci ile Boyun İzometrik Tutuş",
+    "aliases": [
+      "izometrik boyun",
+      "el direnci boyun"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_neck_rotation_band",
+    "name": "Bant ile Boyun Rotasyon Direnci",
+    "aliases": [
+      "boyun rotasyon",
+      "neck rotation"
+    ],
+    "category": "fitness",
+    "muscleGroup": "boyun",
+    "trackingType": "sets_reps_weight",
+    "met": 3.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_power_clean",
+    "name": "Power Clean (Halter Silkme)",
+    "aliases": [
+      "power clean",
+      "halter silkme",
+      "clean"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_hang_clean",
+    "name": "Hang Clean",
+    "aliases": [
+      "hang clean",
+      "diz ustu silkme"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_clean_and_jerk",
+    "name": "Clean & Jerk (Silkme & İtiş)",
+    "aliases": [
+      "clean and jerk",
+      "olimpik kaldiris"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 8.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_snatch",
+    "name": "Barbell Snatch (Koparma)",
+    "aliases": [
+      "snatch",
+      "koparma"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_kettlebell_swing",
+    "name": "Kettlebell Swing",
+    "aliases": [
+      "kettlebell swing",
+      "kb swing",
+      "girya savurma"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_turkish_getup",
+    "name": "Turkish Get-Up",
+    "aliases": [
+      "turkish get up",
+      "tgu"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 6.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_thruster",
+    "name": "Barbell / Dumbbell Thruster",
+    "aliases": [
+      "thruster",
+      "barbell thruster"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_box_jump",
+    "name": "Box Jump (Kutuya Sıçrama)",
+    "aliases": [
+      "box jump",
+      "kutuya sicrama",
+      "pliometrik"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_sled_push",
+    "name": "Kızak İtiş (Sled Push / Prowler)",
+    "aliases": [
+      "sled push",
+      "kizak itis",
+      "prowler"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 8.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_sled_pull",
+    "name": "Kızak Çekiş (Sled Pull)",
+    "aliases": [
+      "sled pull",
+      "kizak cekis"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 8.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_battle_ropes",
+    "name": "Battle Ropes (Savaş Halatı)",
+    "aliases": [
+      "battle ropes",
+      "savas halati",
+      "halat sallama"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 8.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_fit_wall_ball",
+    "name": "Wall Ball Shot (Duvara Sağlık Topu)",
+    "aliases": [
+      "wall ball",
+      "duvara top atma"
+    ],
+    "category": "fitness",
+    "muscleGroup": "atletik",
+    "trackingType": "sets_reps_weight",
+    "met": 7.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_run_easy",
+    "name": "Hafif Tempo Koşu (Jogging)",
+    "aliases": [
+      "kosu",
+      "hafif kosu",
+      "jogging"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_run_moderate",
+    "name": "Orta Tempo Koşu (8–10 km/sa)",
+    "aliases": [
+      "orta tempo kosu",
+      "tempo kosu"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 9.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_run_fast",
+    "name": "Yüksek Tempo Koşu (12+ km/sa)",
+    "aliases": [
+      "hizli kosu",
+      "yuksek tempo kosu"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 12.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_treadmill_run",
+    "name": "Koşu Bandı (Treadmill Koşu)",
+    "aliases": [
+      "kosu bandi",
+      "treadmill"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 9.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_incline_walk",
+    "name": "Eğimli Koşu Bandı Yürüyüşü (12-3-30 vb.)",
+    "aliases": [
+      "egimli yuruyus",
+      "incline walk",
+      "rampali yuruyus"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 6.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_sprint_intervals",
+    "name": "Sprint İnterval (HIIT Koşu)",
+    "aliases": [
+      "sprint",
+      "hiit kosu",
+      "interval kosu"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 12.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_hill_sprint",
+    "name": "Yokuş / Tepe Sprinti",
+    "aliases": [
+      "yokus sprint",
+      "hill sprint"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 12.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_walk_brisk",
+    "name": "Tempolu Yürüyüş",
+    "aliases": [
+      "tempolu yuruyus",
+      "yuruyus",
+      "hizli yuruyus"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 4.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_walk_casual",
+    "name": "Hafif / Günlük Yürüyüş",
+    "aliases": [
+      "hafif yuruyus",
+      "gezinti yuruyusu"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 3.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_hiking",
+    "name": "Doğa Yürüyüşü / Trekking",
+    "aliases": [
+      "trekking",
+      "doga yuruyusu",
+      "hiking"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 6.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_cycling_outdoor",
+    "name": "Dış Mekan Bisiklet (Orta Tempo)",
+    "aliases": [
+      "bisiklet",
+      "dis mekan bisiklet",
+      "yol bisikleti"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_cycling_fast",
+    "name": "Yüksek Tempo Yol Bisikleti",
+    "aliases": [
+      "hizli bisiklet",
+      "performans bisiklet"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 10.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_stationary_bike",
+    "name": "Kondisyon Bisikleti (Sabit)",
+    "aliases": [
+      "kondisyon bisikleti",
+      "sabit bisiklet"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 6.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_spinning",
+    "name": "Spinning / Cycling Dersi",
+    "aliases": [
+      "spinning",
+      "indoor cycling"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_assault_bike",
+    "name": "Air Bike / Assault Bike",
+    "aliases": [
+      "air bike",
+      "assault bike",
+      "hava bisikleti"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 10.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_elliptical",
+    "name": "Eliptik Bisiklet (Cross Trainer)",
+    "aliases": [
+      "eliptik",
+      "eliptik bisiklet",
+      "cross trainer"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 6.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_rowing_machine",
+    "name": "Kürek Ergometresi (Rowing Machine)",
+    "aliases": [
+      "kurek",
+      "rowing",
+      "kurek makinesi"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_stairmaster",
+    "name": "Merdiven Çıkma Makinesi (StairMaster)",
+    "aliases": [
+      "stairmaster",
+      "merdiven makinesi",
+      "stepmill"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 9.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_stairs_real",
+    "name": "Gerçek Merdiven Çıkma / İnme",
+    "aliases": [
+      "merdiven cikma",
+      "stad merdiveni"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.2,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_swimming_freestyle",
+    "name": "Yüzme (Serbest Stil)",
+    "aliases": [
+      "yuzme",
+      "serbest yuzme"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_swimming_breaststroke",
+    "name": "Yüzme (Kurbağalama / Orta)",
+    "aliases": [
+      "kurbagalama yuzme",
+      "havuz yuzme"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 7.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_jump_rope_cardio",
+    "name": "İp Atlama (Kardiyo)",
+    "aliases": [
+      "ip atlama kardiyo",
+      "kardiyo ip"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 11.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_burpees_cardio",
+    "name": "Burpee Kondisyon Seti",
+    "aliases": [
+      "burpee",
+      "burpees"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 9.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_jumping_jacks",
+    "name": "Jumping Jacks / Kardiyo Devresi",
+    "aliases": [
+      "jumping jack",
+      "kardiyo devresi"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 7.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_football",
+    "name": "Halı Saha / Futbol",
+    "aliases": [
+      "futbol",
+      "hali saha"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.5,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_basketball",
+    "name": "Basketbol (Maç / Tempo)",
+    "aliases": [
+      "basketbol",
+      "basketball maci"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_tennis",
+    "name": "Tenis (Tekler)",
+    "aliases": [
+      "tenis",
+      "kort tenisi"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 7.3,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_badminton",
+    "name": "Badminton",
+    "aliases": [
+      "badminton",
+      "kort badminton"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 5.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_ski_erg",
+    "name": "SkiErg (Kayak Ergometresi)",
+    "aliases": [
+      "skierg",
+      "kayak makinesi"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 8.8,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  },
+  {
+    "id": "ex_car_rollerblade",
+    "name": "Paten / Kaykay",
+    "aliases": [
+      "paten",
+      "kaykay"
+    ],
+    "category": "kardiyo",
+    "muscleGroup": "kardiyo",
+    "trackingType": "time_distance",
+    "met": 7.0,
+    "intensityMultipliers": {
+      "hafif": 0.8,
+      "orta": 1.0,
+      "yuksek": 1.28
+    }
+  }
+]
