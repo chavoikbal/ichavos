@@ -89,14 +89,14 @@ async function drawBaseBackdrop(ctx, theme) {
   ctx.fillRect(0, 0, W, H);
 
   // Üst marka şeridi
-  const logoImg = await loadImage('./assets/icons/icon-192.svg');
+  const logoImg = await loadImage('./assets/logo-ichavos.png');
   const emblemImg = theme.type === 'athlete' && theme.icon ? await loadImage(theme.icon) : null;
   if (logoImg) ctx.drawImage(logoImg, 84, 88, 72, 72);
   ctx.fillStyle = p.text;
-  ctx.font = '800 48px system-ui, -apple-system, sans-serif';
+  ctx.font = '800 48px Montserrat, system-ui, -apple-system, sans-serif';
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
-  ctx.fillText('İchavos', logoImg ? 174 : 84, 124);
+  ctx.fillText('İCHAVOS', logoImg ? 174 : 84, 124);
 
   if (emblemImg) {
     ctx.drawImage(emblemImg, W - 166, 84, 82, 82);

@@ -141,7 +141,7 @@ export const FALLBACK_THEME = {
   tag: 'İCHAVOS',
   type: 'system',
   mode: 'dark',
-  icon: './assets/icons/icon-192.svg',
+  icon: './assets/icons/icon-192.png',
   bgImage: null,
   bgStyle: null,
   quoteRotationSec: 14,

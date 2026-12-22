@@ -236,7 +236,7 @@ function startQuoteTimer(sec = 14) {
 
 /** Tema ikonu SVG (kırılırsa güvenli geri dönüş) */
 export function themeBadgeHTML(theme = currentTheme(), size = 32) {
-  const src = theme.icon || './assets/icons/icon-192.svg';
+  const src = theme.icon || './assets/icons/icon-192.png';
   return `<img class="theme-emblem" src="${escapeHtml(src)}" width="${size}" height="${size}" alt="${escapeHtml(theme.name)}" onerror="this.style.display='none'">`;
 }
 
