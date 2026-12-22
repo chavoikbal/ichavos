@@ -785,3 +785,179 @@ input[type="range"] { width: 100%; accent-color: var(--primary); }
   cursor: pointer;
 }
 .chart-canvas { width: 100%; display: block; }
+
+/* Takviye Checklist Şeridi (Özet) */
+.supp-card {
+  padding: 8px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  transition: border-color 0.2s ease;
+}
+.supp-card.all-done {
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+}
+.supp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 24px;
+}
+.supp-title {
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
+  white-space: nowrap;
+}
+.supp-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.supp-streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--secondary) 16%, var(--surface-alt));
+  border: 1px solid color-mix(in srgb, var(--secondary) 38%, transparent);
+  color: var(--secondary);
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.supp-count {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-muted);
+}
+.supp-card.all-done .supp-count {
+  color: var(--primary);
+}
+.supp-edit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--text-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.supp-edit-btn.active {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.supp-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  max-width: 100%;
+  padding-bottom: 1px;
+}
+.supp-chips::-webkit-scrollbar { display: none; }
+.supp-chip {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+.supp-chip.checked {
+  background: color-mix(in srgb, var(--primary) 24%, var(--surface-alt));
+  border-color: color-mix(in srgb, var(--primary) 70%, var(--border));
+}
+.supp-chip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 4px 11px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.supp-chip-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: transparent;
+  flex-shrink: 0;
+}
+.supp-chip.checked .supp-chip-check {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}
+.supp-chip-dose {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.supp-chip-del {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-right: 4px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255, 59, 92, 0.16);
+  color: var(--text);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.supp-empty {
+  font-size: 12px;
+  color: var(--text-muted);
+  padding: 4px 0;
+}
+.supp-add-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.85fr) auto;
+  gap: 6px;
+  align-items: center;
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}
+.supp-add-row .input {
+  min-height: 36px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+.supp-add-row .btn {
+  min-height: 36px;
+  padding: 0 12px;
+}
+

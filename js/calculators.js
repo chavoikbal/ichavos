@@ -219,6 +219,33 @@ export function calcStreak(activeDates, today = todayStr()) {
   return count;
 }
 
+/**
+ * Takviye checklist serisi: aktif tüm takviyelerin eksiksiz işaretlendiği ardışık gün sayısı.
+ * Bugün henüz tamamlanmamışsa dünden geriye sayar.
+ */
+export function calcSupplementStreak(supplements, supplementLogs, refDate = todayStr()) {
+  if (!Array.isArray(supplements) || supplements.length === 0) return 0;
+  if (!supplementLogs || typeof supplementLogs !== 'object') return 0;
+  const activeIds = supplements.map((s) => s.id).filter(Boolean);
+  if (activeIds.length === 0) return 0;
+
+  const isDayComplete = (dateStr) => {
+    const checked = supplementLogs[dateStr];
+    if (!Array.isArray(checked) || checked.length === 0) return false;
+    const set = new Set(checked);
+    return activeIds.every((id) => set.has(id));
+  };
+
+  let day = isDayComplete(refDate) ? refDate : addDays(refDate, -1);
+  let count = 0;
+  while (isDayComplete(day)) {
+    count++;
+    day = addDays(day, -1);
+    if (count > 3660) break;
+  }
+  return count;
+}
+
 // ---------- 11.1. Kalan makroya göre akıllı öneri ----------
 const SUGGEST_CATEGORIES = ['protein', 'sut_kahvalti', 'takviye_icecek'];
 

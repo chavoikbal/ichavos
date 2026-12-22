@@ -2,6 +2,13 @@
 import { get, put } from './db.js';
 import { todayStr } from './utils.js';
 
+export const DEFAULT_SUPPLEMENTS = Object.freeze([
+  { id: 'supp_kreatin', name: 'Kreatin', dose: '' },
+  { id: 'supp_omega3', name: 'Omega-3', dose: '' },
+  { id: 'supp_magnezyum', name: 'Magnezyum', dose: '' },
+  { id: 'supp_multivitamin', name: 'Multivitamin', dose: '' }
+]);
+
 export const DEFAULT_PROFILE = Object.freeze({
   id: 'main',
   weightKg: 75,
@@ -15,7 +22,9 @@ export const DEFAULT_PROFILE = Object.freeze({
   waterTargetMl: 3000,
   dismissedProfileBanner: false,
   themeId: 'ronnie',
-  bgSettings: { useCustomPhoto: false, overlayOpacity: 0.24, blurPx: 1 }
+  bgSettings: { useCustomPhoto: false, overlayOpacity: 0.24, blurPx: 1 },
+  supplements: DEFAULT_SUPPLEMENTS,
+  supplementLogs: {}
 });
 
 export const state = {
@@ -45,6 +54,28 @@ export function emit(evt, payload) {
   }
 }
 
+function sanitizeSupplements(list, fallback) {
+  if (list === undefined) return fallback.map((s) => ({ ...s }));
+  if (!Array.isArray(list)) return fallback.map((s) => ({ ...s }));
+  return list
+    .filter((item) => item && typeof item === 'object' && typeof item.id === 'string' && item.id.trim() && typeof item.name === 'string' && item.name.trim())
+    .map((item) => ({
+      id: item.id.trim(),
+      name: item.name.trim(),
+      dose: typeof item.dose === 'string' ? item.dose.trim() : ''
+    }));
+}
+
+function sanitizeSupplementLogs(logs) {
+  if (!logs || typeof logs !== 'object' || Array.isArray(logs)) return {};
+  const clean = {};
+  for (const [dateKey, ids] of Object.entries(logs)) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateKey) || !Array.isArray(ids)) continue;
+    clean[dateKey] = [...new Set(ids.filter((id) => typeof id === 'string' && id.trim()))];
+  }
+  return clean;
+}
+
 function mergeProfile(saved) {
   const base = structuredCloneSafe(DEFAULT_PROFILE);
   if (!saved || typeof saved !== 'object') return base;
@@ -53,7 +84,9 @@ function mergeProfile(saved) {
     ...saved,
     id: 'main',
     targets: { ...base.targets, ...(saved.targets || {}) },
-    bgSettings: { ...base.bgSettings, ...(saved.bgSettings || {}) }
+    bgSettings: { ...base.bgSettings, ...(saved.bgSettings || {}) },
+    supplements: sanitizeSupplements(saved.supplements, base.supplements),
+    supplementLogs: sanitizeSupplementLogs(saved.supplementLogs)
   };
 }
 

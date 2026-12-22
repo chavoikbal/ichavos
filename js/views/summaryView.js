@@ -3,12 +3,14 @@ import { getByDate, get, put, getAll } from '../db.js';
 import { state, saveProfile, setDate, dataChanged } from '../store.js';
 import { allFoods } from '../dataLoader.js';
 import { unitLabel } from '../foodParser.js';
-import { dayBalance, totalVolume, suggestForRemaining } from '../calculators.js';
+import { dayBalance, totalVolume, suggestForRemaining, calcSupplementStreak } from '../calculators.js';
 import { calorieRingSVG } from '../charts.js';
 import { currentTheme, currentQuote, nextQuote, themeBadgeHTML } from '../themeEngine.js';
 import { openStoryModal } from '../storyCard.js';
 import { dateBarHTML, icon, openModal, toast } from '../ui.js';
-import { addDays, todayStr, fmt, escapeHtml, clamp, defaultMealType, uid } from '../utils.js';
+import { addDays, todayStr, fmt, escapeHtml, clamp, defaultMealType, uid, normalizeText } from '../utils.js';
+
+let suppEditMode = false;
 
 export function openProteinSuggestionModal(remainingProtein, remainingKcal, onAdded) {
   const suggestions = suggestForRemaining(allFoods(), remainingProtein, remainingKcal, { max: 5 });
@@ -78,6 +80,16 @@ export async function renderSummaryView(root, { navigate }) {
   const quote = currentQuote();
   const fitnessVol = workouts.filter((w) => w.category === 'fitness').reduce((a, w) => a + totalVolume(w.sets), 0);
   const showSuggest = balance.remainingProtein >= 10 && balance.remaining >= 100;
+
+  const supplements = Array.isArray(profile.supplements) ? profile.supplements : [];
+  const supplementLogs = (profile.supplementLogs && typeof profile.supplementLogs === 'object') ? profile.supplementLogs : {};
+  const activeIds = new Set(supplements.map((s) => s.id));
+  const checkedForDate = (Array.isArray(supplementLogs[date]) ? supplementLogs[date] : []).filter((id) => activeIds.has(id));
+  const checkedSet = new Set(checkedForDate);
+  const suppTotal = supplements.length;
+  const suppDone = checkedSet.size;
+  const suppAllDone = suppTotal > 0 && suppDone === suppTotal;
+  const suppStreak = calcSupplementStreak(supplements, supplementLogs, date);
 
   const pct = (val, tgt) => clamp(tgt > 0 ? (val / tgt) * 100 : 0, 0, 100).toFixed(0);
 
@@ -149,6 +161,41 @@ export async function renderSummaryView(root, { navigate }) {
       </div>
     </div>
 
+    <div class="card-glass supp-card ${suppAllDone ? 'all-done' : ''}" data-supp-card>
+      <div class="supp-head">
+        <span class="supp-title">TAKVİYELER</span>
+        <div class="supp-meta">
+          ${suppStreak >= 1 ? `<span class="supp-streak" title="Kesintisiz takviye serisi">${icon('flame', 12)} ${suppStreak} gün</span>` : ''}
+          <span class="supp-count" data-supp-count>${suppDone}/${suppTotal}</span>
+          <button type="button" class="supp-edit-btn ${suppEditMode ? 'active' : ''}" data-supp-edit aria-pressed="${suppEditMode ? 'true' : 'false'}">
+            ${icon(suppEditMode ? 'check' : 'edit', 12)} ${suppEditMode ? 'Bitti' : 'Düzenle'}
+          </button>
+        </div>
+      </div>
+      ${supplements.length
+        ? `<div class="supp-chips">
+            ${supplements.map((s) => {
+              const isChecked = checkedSet.has(s.id);
+              return `
+                <div class="supp-chip ${isChecked ? 'checked' : ''}">
+                  <button type="button" class="supp-chip-btn" data-supp-toggle="${escapeHtml(s.id)}" aria-pressed="${isChecked ? 'true' : 'false'}">
+                    <span class="supp-chip-check">${icon('check', 10)}</span>
+                    <span>${escapeHtml(s.name)}</span>
+                    ${s.dose ? `<span class="supp-chip-dose">${escapeHtml(s.dose)}</span>` : ''}
+                  </button>
+                  ${suppEditMode ? `<button type="button" class="supp-chip-del" data-supp-del="${escapeHtml(s.id)}" aria-label="${escapeHtml(s.name)} kaldır">${icon('close', 12)}</button>` : ''}
+                </div>`;
+            }).join('')}
+          </div>`
+        : `<div class="supp-empty">Takviye listesi boş.${suppEditMode ? ' Aşağıdan yeni takviye ekleyebilirsin.' : ' Düzenle butonuna basarak takviye ekleyebilirsin.'}</div>`}
+      ${suppEditMode ? `
+        <form class="supp-add-row" data-supp-form>
+          <input type="text" class="input" name="suppName" placeholder="Takviye adı (ör. B12)" maxlength="32" required />
+          <input type="text" class="input" name="suppDose" placeholder="Doz (ör. 5g)" maxlength="20" />
+          <button type="submit" class="btn btn-primary btn-sm" data-supp-add>${icon('plus', 14)} Ekle</button>
+        </form>` : ''}
+    </div>
+
     <div class="card-glass">
       <div class="card-head">
         <h2 class="card-title">Günün Antrenmanı</h2>
@@ -185,6 +232,67 @@ export async function renderSummaryView(root, { navigate }) {
 
   root.querySelectorAll('[data-go]').forEach((b) => {
     b.addEventListener('click', () => navigate(b.dataset.go));
+  });
+
+  // Takviye checklist olayları
+  root.querySelector('[data-supp-edit]')?.addEventListener('click', () => {
+    suppEditMode = !suppEditMode;
+    renderSummaryView(root, { navigate });
+  });
+
+  root.querySelectorAll('[data-supp-toggle]').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const id = b.dataset.suppToggle;
+      if (!id) return;
+      const curSupps = Array.isArray(state.profile?.supplements) ? state.profile.supplements : [];
+      const curLogs = (state.profile?.supplementLogs && typeof state.profile.supplementLogs === 'object') ? state.profile.supplementLogs : {};
+      const curActive = new Set(curSupps.map((s) => s.id));
+      const curChecked = (Array.isArray(curLogs[date]) ? curLogs[date] : []).filter((x) => curActive.has(x));
+      const nextSet = new Set(curChecked);
+      const willCheck = !nextSet.has(id);
+      if (willCheck) nextSet.add(id);
+      else nextSet.delete(id);
+      const nextLogs = { ...curLogs, [date]: [...nextSet] };
+      await saveProfile({ supplementLogs: nextLogs });
+      if (willCheck && curSupps.length > 0 && nextSet.size === curSupps.length) {
+        const nextStreak = calcSupplementStreak(curSupps, nextLogs, date);
+        toast(nextStreak >= 2 ? `Günlük tüm takviyeler tamamlandı! (${nextStreak} gün seri)` : 'Günlük tüm takviyeler tamamlandı!');
+      }
+    });
+  });
+
+  root.querySelectorAll('[data-supp-del]').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const id = b.dataset.suppDel;
+      const curSupps = Array.isArray(state.profile?.supplements) ? state.profile.supplements : [];
+      const nextSupps = curSupps.filter((s) => s.id !== id);
+      await saveProfile({ supplements: nextSupps });
+      toast('Takviye listeden kaldırıldı.');
+    });
+  });
+
+  root.querySelector('[data-supp-form]')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    const name = String(form.suppName?.value || '').trim();
+    const dose = String(form.suppDose?.value || '').trim();
+    if (!name) {
+      toast('Takviye adı gerekli.', { type: 'warn' });
+      return;
+    }
+    const norm = normalizeText(name);
+    if (!norm) {
+      toast('Geçerli bir takviye adı girin.', { type: 'warn' });
+      return;
+    }
+    const curSupps = Array.isArray(state.profile?.supplements) ? state.profile.supplements : [];
+    if (curSupps.some((s) => normalizeText(s.name) === norm)) {
+      toast('Bu takviye zaten listede.', { type: 'warn' });
+      return;
+    }
+    const nextSupps = [...curSupps, { id: uid('supp'), name, dose }];
+    await saveProfile({ supplements: nextSupps });
+    toast(`${name} takviye listesine eklendi.`);
   });
 
   // Su ekle/azalt
