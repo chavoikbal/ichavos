@@ -13,17 +13,20 @@ let currentThemeObj = null;
 function setCssVars(theme) {
   const root = document.documentElement;
   const p = theme.palette;
+  const isLight = theme.mode === 'light';
   root.dataset.theme = theme.id;
-  root.dataset.mode = theme.mode === 'light' ? 'light' : 'dark';
+  root.dataset.mode = isLight ? 'light' : 'dark';
   const vars = {
     '--bg': p.bg,
-    '--surface': p.surface,
-    '--surface-alt': p.surfaceAlt,
+    '--surface': isLight ? p.surface : 'rgba(10, 8, 12, 0.08)',
+    '--bg-card': isLight ? p.surface : 'rgba(10, 8, 12, 0.08)',
+    '--surface-alt': isLight ? p.surfaceAlt : 'rgba(10, 8, 12, 0.12)',
+    '--surface-bar': isLight ? p.surfaceAlt : 'rgba(10, 8, 12, 0.18)',
     '--text': p.text,
-    '--text-muted': p.textMuted,
+    '--text-muted': isLight ? p.textMuted : '#D2CCD8',
     '--primary': p.primary,
     '--secondary': p.secondary,
-    '--border': p.border,
+    '--border': isLight ? p.border : 'rgba(255, 255, 255, 0.15)',
     '--accent-glow': p.accentGlow
   };
   for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
@@ -54,7 +57,7 @@ export async function saveCustomBgImage(dataUrl) {
 export async function resetCustomBg() {
   try { await del('user_assets', 'custom_bg_image'); } catch (_) { /* yok say */ }
   customBgUrl = null;
-  await saveProfile({ bgSettings: { useCustomPhoto: false } });
+  await saveProfile({ bgSettings: { useCustomPhoto: false, overlayOpacity: 0, blurPx: 0 } });
   applyBackground();
 }
 
@@ -109,9 +112,13 @@ export function applyBackground() {
   if (!imgEl || !overlayEl) return;
 
   const theme = currentThemeObj || getTheme(state.profile.themeId);
-  const cfg = state.profile.bgSettings || { useCustomPhoto: false, overlayOpacity: 0.76, blurPx: 2 };
-  const opacity = clamp(Number(cfg.overlayOpacity ?? 0.76), 0.40, 0.92);
-  const blurPx = clamp(Number(cfg.blurPx ?? 2), 0, 12);
+  const cfg = state.profile.bgSettings || { useCustomPhoto: false, overlayOpacity: 0, blurPx: 0 };
+  const opacity = clamp(Number(cfg.overlayOpacity ?? 0), 0, 0.92);
+  const blurPx = clamp(Number(cfg.blurPx ?? 0), 0, 12);
+
+  const rootStyle = document.documentElement.style;
+  rootStyle.setProperty('--bg-overlay-opacity', String(opacity));
+  rootStyle.setProperty('--bg-blur', `${blurPx}px`);
 
   const useCustom = !!cfg.useCustomPhoto && !!customBgUrl;
   const src = useCustom ? customBgUrl : theme.bgImage;
@@ -123,15 +130,18 @@ export function applyBackground() {
       imgEl.style.backgroundPosition = 'center center';
       imgEl.style.backgroundSize = 'cover';
       imgEl.style.opacity = '1';
-      imgEl.style.filter = `blur(${blurPx}px)`;
+      rootStyle.setProperty('--bg-photo-opacity', '1');
+      imgEl.style.filter = blurPx > 0 ? `blur(${blurPx}px)` : 'none';
     } else {
       const bs = theme.bgStyle || {};
       imgEl.style.backgroundPosition = bs.position || 'center 25%';
       imgEl.style.backgroundSize = bs.size || 'cover';
-      // Kullanıcı karartma/opaklık ayarı hem hazır sporcu fotoğraflarına hem özel fotoğrafa etki eder
-      imgEl.style.opacity = String(clamp(1.06 - opacity * 0.88, 0.14, 0.65));
+      const photoOpacity = clamp(1 - opacity * 0.85, 0.15, 1);
+      imgEl.style.opacity = String(photoOpacity);
+      rootStyle.setProperty('--bg-photo-opacity', String(photoOpacity));
       const baseFilter = bs.filter ? `${bs.filter} ` : '';
-      imgEl.style.filter = `${baseFilter}blur(${blurPx}px)`.trim();
+      const blurPart = blurPx > 0 ? `blur(${blurPx}px)` : '';
+      imgEl.style.filter = `${baseFilter}${blurPart}`.trim() || 'none';
     }
 
     // Görsel yüklenemezse sessizce gizle (kırık resim ikonu yok)
@@ -143,9 +153,14 @@ export function applyBackground() {
   } else {
     imgEl.style.display = 'none';
     imgEl.style.backgroundImage = '';
+    rootStyle.setProperty('--bg-photo-opacity', '1');
   }
 
-  // Vinyet + Karartma katmanı
+  // Vinyet + Karartma katmanı (0% iken karartma uygulanmaz)
+  if (opacity <= 0) {
+    overlayEl.style.background = 'none';
+    return;
+  }
   const p = theme.palette;
   const tint = theme.mode === 'light'
     ? `rgba(245, 243, 244, ${opacity})`

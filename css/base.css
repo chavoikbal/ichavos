@@ -42,6 +42,8 @@ body.modal-open {
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center 25%;
+  opacity: var(--bg-photo-opacity, 1);
+  filter: blur(var(--bg-blur, 0px));
   transition: opacity 0.35s ease, filter 0.25s ease;
   display: none;
 }
@@ -49,6 +51,7 @@ body.modal-open {
 #bg-overlay {
   position: absolute;
   inset: 0;
+  background: rgba(8, 7, 11, var(--bg-overlay-opacity, 0));
   transition: background 0.3s ease;
 }
 
@@ -92,10 +95,11 @@ body.modal-open {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  background: var(--surface);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: var(--surface-bar);
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
   border-bottom: 1px solid var(--border);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
 }
 
 .brand {
@@ -145,10 +149,16 @@ body.modal-open {
   padding-bottom: env(safe-area-inset-bottom, 0px);
   display: grid;
   grid-template-columns: repeat(5, 1fr);
-  background: var(--surface);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: var(--surface-bar);
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
   border-top: 1px solid var(--border);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+html[data-mode="light"] .top-bar,
+html[data-mode="light"] .bottom-nav {
+  text-shadow: none;
 }
 
 .nav-btn {

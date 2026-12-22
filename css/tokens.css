@@ -1,13 +1,15 @@
 /* İchavos — Tasarım değişkenleri, tema katmanı ve cam efekti */
 :root {
   --bg: #0A0A0C;
-  --surface: rgba(22, 20, 26, 0.84);
-  --surface-alt: rgba(34, 30, 40, 0.88);
+  --surface: rgba(10, 8, 12, 0.08);
+  --bg-card: rgba(10, 8, 12, 0.08);
+  --surface-alt: rgba(10, 8, 12, 0.12);
+  --surface-bar: rgba(10, 8, 12, 0.18);
   --text: #F7F5F8;
-  --text-muted: #A9A2B0;
+  --text-muted: #D2CCD8;
   --primary: #E11D48;
   --secondary: #FFB703;
-  --border: rgba(225, 29, 72, 0.22);
+  --border: rgba(255, 255, 255, 0.15);
   --accent-glow: rgba(225, 29, 72, 0.28);
 
   --success: #22C55E;
@@ -25,8 +27,11 @@
   --radius-lg: 22px;
   --radius-pill: 999px;
 
-  --glass-blur: 10px;
-  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.28);
+  --bg-overlay-opacity: 0;
+  --bg-photo-opacity: 1;
+  --bg-blur: 0px;
+  --glass-blur: 0px;
+  --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.18);
   --frame-max: 480px;
   --top-h: 56px;
   --nav-h: 66px;

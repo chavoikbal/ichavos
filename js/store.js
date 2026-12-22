@@ -15,7 +15,7 @@ export const DEFAULT_PROFILE = Object.freeze({
   waterTargetMl: 3000,
   dismissedProfileBanner: false,
   themeId: 'dark',
-  bgSettings: { useCustomPhoto: false, overlayOpacity: 0.76, blurPx: 2 }
+  bgSettings: { useCustomPhoto: false, overlayOpacity: 0, blurPx: 0 }
 });
 
 export const state = {

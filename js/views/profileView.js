@@ -109,12 +109,12 @@ export async function renderProfileView(root) {
         </button>
       </div>
       <label class="field">
-        <span>Karartma / Opaklık (<strong data-op-lbl>${Math.round((p.bgSettings.overlayOpacity ?? 0.76) * 100)}%</strong>)</span>
-        <input type="range" min="40" max="92" step="2" value="${Math.round((p.bgSettings.overlayOpacity ?? 0.76) * 100)}" data-bg-opacity>
+        <span>Karartma / Opaklık (<strong data-op-lbl>${Math.round((p.bgSettings.overlayOpacity ?? 0) * 100)}%</strong>)</span>
+        <input type="range" min="0" max="92" step="2" value="${Math.round((p.bgSettings.overlayOpacity ?? 0) * 100)}" data-bg-opacity>
       </label>
       <label class="field" style="margin-top:8px">
-        <span>Bulanıklık (<strong data-blur-lbl>${p.bgSettings.blurPx ?? 2}px</strong>)</span>
-        <input type="range" min="0" max="12" step="1" value="${p.bgSettings.blurPx ?? 2}" data-bg-blur>
+        <span>Bulanıklık (<strong data-blur-lbl>${p.bgSettings.blurPx ?? 0}px</strong>)</span>
+        <input type="range" min="0" max="12" step="1" value="${p.bgSettings.blurPx ?? 0}" data-bg-blur>
       </label>
     </div>
 

@@ -2,13 +2,18 @@
 
 /* Cam efektli kart */
 .card-glass {
-  background: var(--surface);
-  backdrop-filter: blur(var(--glass-blur));
-  -webkit-backdrop-filter: blur(var(--glass-blur));
-  border: 1px solid var(--border);
+  background: var(--bg-card, var(--surface));
+  backdrop-filter: blur(var(--glass-blur, 0px));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 0px));
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.15));
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-card);
   padding: 14px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+html[data-mode="light"] .card-glass {
+  text-shadow: none;
 }
 
 .card-head {
@@ -50,11 +55,13 @@
   background: var(--primary);
   color: #fff;
   box-shadow: 0 4px 16px var(--accent-glow);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 .btn-secondary {
   background: var(--secondary);
   color: #141218;
+  text-shadow: none;
 }
 
 .btn-soft {
@@ -252,7 +259,7 @@
   place-items: center;
 }
 .cal-ring { display: block; }
-.ring-track { stroke: rgba(128, 128, 148, 0.2); }
+.ring-track { stroke: rgba(10, 8, 12, 0.12); }
 .ring-fill { stroke: var(--primary); transition: stroke-dashoffset 0.35s ease; }
 .ring-fill.over { stroke: var(--warn); }
 .cal-ring-center {
@@ -275,7 +282,8 @@
 .macro-bar-track {
   height: 7px;
   border-radius: var(--radius-pill);
-  background: rgba(128, 128, 148, 0.2);
+  background: var(--surface-alt);
+  border: 1px solid rgba(255, 255, 255, 0.10);
   overflow: hidden;
 }
 .macro-bar-fill {
@@ -313,7 +321,8 @@
 .water-bar {
   height: 6px;
   border-radius: var(--radius-pill);
-  background: rgba(56, 189, 248, 0.16);
+  background: var(--surface-alt);
+  border: 1px solid rgba(255, 255, 255, 0.10);
   overflow: hidden;
   margin-top: 6px;
 }
@@ -554,7 +563,7 @@ textarea.input { resize: vertical; min-height: 76px; }
 .timer-sheet { display: flex; flex-direction: column; gap: 14px; align-items: center; }
 .timer-sheet .seg-ctrl { width: 100%; }
 .timer-dial-wrap { position: relative; width: 180px; height: 180px; display: grid; place-items: center; }
-.dial-track { stroke: rgba(128,128,148,0.2); }
+.dial-track { stroke: rgba(10, 8, 12, 0.12); }
 .dial-fill { stroke: var(--primary); transition: stroke-dashoffset 0.2s linear; }
 .phase-rest .dial-fill { stroke: var(--success); }
 .phase-prep .dial-fill { stroke: var(--warn); }
@@ -645,8 +654,8 @@ textarea.input { resize: vertical; min-height: 76px; }
   inset: 0;
   z-index: 60;
   background: rgba(0, 0, 0, 0.62);
-  backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
   display: flex;
   align-items: flex-end;
   justify-content: center;

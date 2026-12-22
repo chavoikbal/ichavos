@@ -1,7 +1,7 @@
 // İchavos — Güvenli Offline-First Service Worker (GitHub Pages alt dizin uyumlu)
 // NOT: Arka plan görselleri (bg-*.jpg) veya veri dosyaları (data/*.json) güncellendiğinde
-// eski cache'in takılı kalmaması için CACHE_VERSION değerini artırın (ör. ichavos-v2 -> ichavos-v3).
-const CACHE_VERSION = 'ichavos-v3';
+// eski cache'in takılı kalmaması için CACHE_VERSION değerini artırın (ör. ichavos-v4 -> ichavos-v5).
+const CACHE_VERSION = 'ichavos-v4';
 
 const CORE_ASSETS = [
   './',
