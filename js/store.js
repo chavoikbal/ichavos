@@ -14,7 +14,7 @@ export const DEFAULT_PROFILE = Object.freeze({
   addBurnedToBudget: false,
   waterTargetMl: 3000,
   dismissedProfileBanner: false,
-  themeId: 'dark',
+  themeId: 'ronnie',
   bgSettings: { useCustomPhoto: false, overlayOpacity: 0.24, blurPx: 1 }
 });
 
